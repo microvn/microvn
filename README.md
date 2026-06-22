@@ -41,13 +41,13 @@ MCP-native code-context engine for AI coding agents. Pre-computes the call / imp
 
 Beats every other MCP code-graph server head-to-head: **GitNexus**, **CodeGraphContext**, **Codebase-memory-mcp**, and **Code-review-graph**.
 
-#### ⚙️ Agentpipe &nbsp;<sub>open source · agent-agnostic</sub>
+#### ⚙️ [Agentpipe](https://github.com/microvn/agentpipe) &nbsp;<sub>open source · agent-agnostic</sub>
 
 Spec-first agentic dev toolkit: ~12 commands enforcing spec → tests → build. Works with Claude Code, Codex, and other coding agents.
 
 `8 language stacks` &nbsp;`shipped to 20+ engineers`
 
-#### 📝 Anchord &nbsp;<sub>self-hosted</sub>
+#### 📝 [Anchord](https://github.com/microvn/anchord) &nbsp;<sub>self-hosted</sub>
 
 Annotation layer for docs from any source — AI-generated, hand-written, exported. Publish a doc as a link, collect margin comments, and pull that feedback back into a coding agent over MCP, all on your own box.
 
